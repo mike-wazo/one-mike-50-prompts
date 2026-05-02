@@ -29,7 +29,14 @@
     "title": "Mike Thumbnail in YouTube Recommendations",
     "category": "meta",
     "bestFor": "wrongness inside a recommendation feed",
-    "prompt": "- Use an additional YouTube home or recommendations UI screenshot as the layout reference: keep the thumbnail grid, spacing, search bar, sidebar, profile icon, title/channel/view-count metadata positions as much as possible.\n- The whole image should look like a browser or mobile app screenshot, with YouTube-style cards, duration badges, title lines, channel info, view counts, and upload-time text naturally arranged.\n- Most thumbnails should look like ordinary YouTube videos: vlogs, food videos, games, news, lectures, music, and other normal recommendations.\n- Replace exactly one thumbnail near the center with a strange video whose thumbnail is filled by the first reference character's face.\n- The title of the Mike thumbnail card must be short and read only 'mike'; channel name and view count may be blurry but should feel like real YouTube UI.\n- The Mike thumbnail keeps the same card size, spacing, and text placement as surrounding videos, but stands out clearly because of the face image.\n- Do not copy the identities of people or other videos from the additional reference; use only the UI structure and screen density.\n- Composition exception: the character appears only as one thumbnail among many recommendation cards, not as a real person in space."
+    "prompt": "- Use an additional YouTube home or recommendations UI screenshot as the layout reference: keep the thumbnail grid, spacing, search bar, sidebar, profile icon, title/channel/view-count metadata positions as much as possible.\n- The whole image should look like a browser or mobile app screenshot, with YouTube-style cards, duration badges, title lines, channel info, view counts, and upload-time text naturally arranged.\n- Most thumbnails should look like ordinary YouTube videos: vlogs, food videos, games, news, lectures, music, and other normal recommendations.\n- Replace exactly one thumbnail near the center with a strange video whose thumbnail is filled by the first reference character's face.\n- The title of the Mike thumbnail card must be short and read only 'mike'; channel name and view count may be blurry but should feel like real YouTube UI.\n- The Mike thumbnail keeps the same card size, spacing, and text placement as surrounding videos, but stands out clearly because of the face image.\n- Do not copy the identities of people or other videos from the additional reference; use only the UI structure and screen density.\n- Composition exception: the character appears only as one thumbnail among many recommendation cards, not as a real person in space.",
+    "references": [
+      {
+        "path": "refs/04-youtube-recommendation-mike-thumbnail.png",
+        "role": "ui-layout",
+        "note": "YouTube recommendation grid layout, spacing, search bar, sidebar, and metadata structure."
+      }
+    ]
   },
   {
     "id": "05",
@@ -205,7 +212,14 @@
     "title": "TFT Shop 2-Cost Card",
     "category": "meta",
     "bestFor": "TFT shop champion insert",
-    "prompt": "- Use an additional TFT in-game shop screenshot as the base image and keep it almost unchanged.\n- Do not create a new shop UI or reconstruct the screen layout, left item panel, top card row, bottom board, gold UI, or level UI.\n- Change only one green 2-cost card among the five top shop cards.\n- Inside that 2-cost card's champion portrait area, insert the face or upper body of the first reference character Mike Wazowski.\n- The card name should read 'Mike' or 'MIKE', and the cost should remain the 2-cost coin number 2.\n- The Mike card must fit naturally inside the same card size, green 2-cost frame, bottom nameplate, and game screenshot texture as the surrounding TFT shop cards.\n- Mike is not a center character or a unit on the board. He appears only as one shop card at the top.\n- Composition exception: the character is inserted only as a 2-cost champion card in the shop row of the reference screenshot."
+    "prompt": "- Use an additional TFT in-game shop screenshot as the base image and keep it almost unchanged.\n- Do not create a new shop UI or reconstruct the screen layout, left item panel, top card row, bottom board, gold UI, or level UI.\n- Change only one green 2-cost card among the five top shop cards.\n- Inside that 2-cost card's champion portrait area, insert the face or upper body of the first reference character Mike Wazowski.\n- The card name should read 'Mike' or 'MIKE', and the cost should remain the 2-cost coin number 2.\n- The Mike card must fit naturally inside the same card size, green 2-cost frame, bottom nameplate, and game screenshot texture as the surrounding TFT shop cards.\n- Mike is not a center character or a unit on the board. He appears only as one shop card at the top.\n- Composition exception: the character is inserted only as a 2-cost champion card in the shop row of the reference screenshot.",
+    "references": [
+      {
+        "path": "refs/26-tft-shop-2cost.png",
+        "role": "base-screenshot",
+        "note": "Keep the TFT shop screenshot almost unchanged; replace one green 2-cost shop card with Mike."
+      }
+    ]
   },
   {
     "id": "27",
@@ -213,7 +227,14 @@
     "title": "Overwatch 2 Hero Select Tank Slot",
     "category": "meta",
     "bestFor": "hero-select category error",
-    "prompt": "- Use an additional Overwatch hero-select screenshot as the base image and keep it almost unchanged.\n- Do not create a new hero-select UI or reconstruct the layout, background, central character, top-right hero name, bottom button, or team portrait positions.\n- Change only one small tank hero portrait under the TANK label in the lower-left area.\n- Inside that small tank portrait slot, insert the face or upper body of the first reference character Mike Wazowski.\n- The Mike portrait should match the surrounding small hero cards: same size, crop, UI shine, and border.\n- Mike is not the central preview character and not the selected large character. He appears only as one small portrait in the lower-left TANK section.\n- Composition exception: the character is not the main screen subject, but one small tank portrait slot inside the reference screenshot."
+    "prompt": "- Use an additional Overwatch hero-select screenshot as the base image and keep it almost unchanged.\n- Do not create a new hero-select UI or reconstruct the layout, background, central character, top-right hero name, bottom button, or team portrait positions.\n- Change only one small tank hero portrait under the TANK label in the lower-left area.\n- Inside that small tank portrait slot, insert the face or upper body of the first reference character Mike Wazowski.\n- The Mike portrait should match the surrounding small hero cards: same size, crop, UI shine, and border.\n- Mike is not the central preview character and not the selected large character. He appears only as one small portrait in the lower-left TANK section.\n- Composition exception: the character is not the main screen subject, but one small tank portrait slot inside the reference screenshot.",
+    "references": [
+      {
+        "path": "refs/27-overwatch2-hero-select-tank.png",
+        "role": "base-screenshot",
+        "note": "Keep the hero-select screenshot almost unchanged; replace one small lower-left TANK portrait with Mike."
+      }
+    ]
   },
   {
     "id": "28",
@@ -277,7 +298,14 @@
     "title": "Old MapleStory Henesys Mike",
     "category": "korean",
     "bestFor": "nostalgic game-world wrongness",
-    "prompt": "- Use an additional old MapleStory in-game screenshot reference almost unchanged: tree house, grass platforms, blue sky, existing player characters, name tags, speech bubbles, screen density, and pixel-art tone should remain intact.\n- Do not create a new map, do not add new UI, and do not invent HP/MP bars or hotkey slots that are not in the reference.\n- Mike's identity and expression must follow the first reference: round light-green body, blank white eyes staring forward, dark nose/mouth area, nearly straight flat expression, awkward pathetic meme-face feeling.\n- Mike's art style and compositing must follow the second reference: MapleStory-style pixel-sprite outline, small crisp game character proportions, matching color, shading, anti-aliasing, and name-tag style.\n- Do not turn Mike into a green slime, mushroom monster, generic MapleStory monster, or new original character. Keep the first reference face structure and drooping thin arms/legs while making him a Maple sprite.\n- Mike should blend naturally among the existing players in the second reference, similar in screen size to nearby characters, while the facial expression remains clearly readable.\n- Mike may stand or sit on the grass platform near existing characters, with a small name tag 'Mike' above him.\n- Preserve existing players, speech bubbles, house, trees, fence, grass, and sky as much as possible, so it looks like only Mike was added.\n- Overall: bright cute early-2000s MapleStory-style 2D side-scrolling online game screenshot, low resolution, crisp pixel edges, soft pastel colors.\n- Composition exception: the character appears as a small 2D game sprite naturally mixed into an existing MapleStory-like scene, not as a real person."
+    "prompt": "- Use an additional old MapleStory in-game screenshot reference almost unchanged: tree house, grass platforms, blue sky, existing player characters, name tags, speech bubbles, screen density, and pixel-art tone should remain intact.\n- Do not create a new map, do not add new UI, and do not invent HP/MP bars or hotkey slots that are not in the reference.\n- Mike's identity and expression must follow the first reference: round light-green body, blank white eyes staring forward, dark nose/mouth area, nearly straight flat expression, awkward pathetic meme-face feeling.\n- Mike's art style and compositing must follow the second reference: MapleStory-style pixel-sprite outline, small crisp game character proportions, matching color, shading, anti-aliasing, and name-tag style.\n- Do not turn Mike into a green slime, mushroom monster, generic MapleStory monster, or new original character. Keep the first reference face structure and drooping thin arms/legs while making him a Maple sprite.\n- Mike should blend naturally among the existing players in the second reference, similar in screen size to nearby characters, while the facial expression remains clearly readable.\n- Mike may stand or sit on the grass platform near existing characters, with a small name tag 'Mike' above him.\n- Preserve existing players, speech bubbles, house, trees, fence, grass, and sky as much as possible, so it looks like only Mike was added.\n- Overall: bright cute early-2000s MapleStory-style 2D side-scrolling online game screenshot, low resolution, crisp pixel edges, soft pastel colors.\n- Composition exception: the character appears as a small 2D game sprite naturally mixed into an existing MapleStory-like scene, not as a real person.",
+    "references": [
+      {
+        "path": "refs/35-old-maplestory-henesys-mike.webp",
+        "role": "game-layout",
+        "note": "Old MapleStory-style 2D side-scrolling map, sprites, name tags, and chat bubble mood."
+      }
+    ]
   },
   {
     "id": "36",
